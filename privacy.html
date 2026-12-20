@@ -30,7 +30,7 @@
 <main>
   <h1>Luma OS privacy policy</h1>
   <div class="meta">
-    <div><strong>Effective date:</strong> 19 December 2026 (Luma OS 0.56.1 and later)</div>
+    <div><strong>Effective date:</strong> 20 December 2026 (Luma OS 0.56.2 and later)</div>
     <div><strong>Developer:</strong> Nishant</div>
     <div><strong>Contact:</strong> nishiboi27@gmail.com</div>
   </div>
@@ -80,16 +80,18 @@
   <p>To stop: switch "Show what is playing" off in Luma OS Settings, or remove notification access in Android's settings.</p>
 
   <h2>Voice Search (optional)</h2>
-  <p>Luma OS requests no microphone permission. When you use Voice Search, Android hands off speech recognition to your TV's built-in speech service (governed by that service's privacy policy) and returns only the text to Luma OS, which matches it locally on your TV without recording audio or sending search queries to any server. What you type in Search is matched on your TV in the same way and is not stored.</p>
+  <p>Luma OS asks for the microphone permission (Android's RECORD_AUDIO) only when you press Voice Search, and never at any other time. While you speak, your TV's own speech service, the one Android calls SpeechRecognizer (usually Google's), listens and turns your words into text, which Luma OS puts in the search bar. That service may handle the sound on its own servers, under its own privacy policy. Luma OS itself never records, stores or sends your voice.</p>
+  <p>The words are matched on your TV and are not stored or sent to any server by Luma OS; the same goes for what you type. If you refuse the microphone, typing works as before. To take the permission back: Android's settings, Apps, Luma OS, Permissions.</p>
+  <p>Version 0.56.1 and earlier ask for no microphone permission: there the TV's own speech screen listens.</p>
 
   <h2>Permissions</h2>
-  <p>Internet and network state, for the film lists, their pictures and the purchase, and Google Play Billing for the purchase. Luma OS asks for no location, microphone, camera or storage permission.</p>
+  <p>Internet and network state, for the film lists, their pictures and the purchase, and Google Play Billing for the purchase. The microphone, only for Voice Search and only after you allow it. Luma OS asks for no location, camera or storage permission.</p>
 
   <h2>Children</h2>
   <p>Luma OS is not directed at children under 13 and does not knowingly collect their information.</p>
 
   <h2>Your choices</h2>
-  <p>You can use the app without buying anything and without notification access. Data on your TV is deleted as described above. Your Google Play order history is in your Google account, at pay.google.com.</p>
+  <p>You can use the app without buying anything, without the microphone and without notification access. Data on your TV is deleted as described above. Your Google Play order history is in your Google account, at pay.google.com.</p>
 
   <h2>Changes</h2>
   <p>Changes are posted on this page with a new effective date.</p>
